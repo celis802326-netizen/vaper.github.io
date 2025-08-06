@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>VAPEO: Tu vida no es un sabor</title>
+    <meta name="description" content="Información real, directa y sin filtros sobre el vapeo y cómo dejarlo.">
+    <style>
+        :root{
+            --rojo:#ff4757;
+            --negro:#1e1e1e;
+            --gris:#2f2f2f;
+            --blanco:#f5f5f5;
+            --acento:#ffa502;
+            --font:'Segoe UI',Roboto,Helvetica,Arial;
+        }
+        *{margin:0;padding:0;box-sizing:border-box}
+        html{scroll-behavior:smooth}
+        body{
+            font-family:var(--font);
+            background:var(--negro);
+            color:var(--blanco);
+            line-height:1.6;
+        }
+        nav{
+            position:fixed;top:0;width:100%;z-index:1000;
+            background:rgba(30,30,30,.9);display:flex;
+            align-items:center;justify-content:space-between;
+            padding:.8rem 1.2rem;backdrop-filter:blur(5px);
+        }
+        nav img{height:40px}
+        nav ul{display:flex;list-style:none;gap:1rem}
+        nav a{color:var(--blanco);text-decoration:none;font-weight:600}
+        nav a:hover{color:var(--acento)}
+        header{
+            height:100vh;display:flex;flex-direction:column;
+            align-items:center;justify-content:center;
+            background:url('https://images.unsplash.com/photo-1606851181064-b7507b243c0d?auto=format&fit=crop&w=1650&q=80') center/cover;
+            position:relative;
+        }
+        header::after{
+            content:"";position:absolute;inset:0;
+            background:rgba(0,0,0,.65)
+        }
+        header h1,header p,header button{position:relative;z-index:2}
+        header h1{font-size:2.5rem;text-align:center;margin-bottom:.5rem}
+        header p{font-size:1.2rem;margin-bottom:1.5rem;max-width:600px;text-align:center}
+        .btn{
+            background:var(--rojo);color:var(--blanco);
+            padding:.8rem 1.6rem;border:none;border-radius:50px;
+            font-size:1rem;cursor:pointer;transition:.3s
+        }
+        .btn:hover{background:var(--acento);color:var(--negro)}
+        section{padding:4rem 1rem;max-width:1000px;margin:auto}
+        h2{font-size:2rem;margin-bottom:1rem}
+        .grid{display:grid;gap:1.5rem}
+        .card{
+            background:var(--gris);padding:1.5rem;border-radius:8px
+        }
+        #videoPSA video{width:100%;max-width:700px;border-radius:8px}
+        .oculto{display:none}
+        #quizResult{margin-top:1rem;font-weight:bold}
+        #randomFactBox{
+            background:var(--gris);padding:1rem;border-left:5px solid var(--rojo);
+            margin:1rem 0;border-radius:5px
+        }
+        #compromisoContainer{
+            margin-top:1.5rem
+        }
+        #compromisosList li{
+            background:var(--gris);margin:.5rem 0;padding:.5rem;border-radius:5px
+        }
+        footer{
+            background:#111;text-align:center;padding:2rem 1rem;font-size:.9rem
+        }
+        footer a{color:var(--acento)}
+        @media(max-width:600px){
+            header h1{font-size:2rem}
+            nav ul{flex-direction:column;background:var(--gris);padding:.5rem;border-radius:5px}
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 24 24' fill='none' stroke='%23ffa502' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'%3E%3C/circle%3E%3Cline x1='15' y1='9' x2='9' y2='15'%3E%3C/line%3E%3Cline x1='9' y1='9' x2='15' y2='15'%3E%3C/line%3E%3C/svg%3E" alt="Logo">
+    <ul>
+        <li><a href="#quees">¿Qué es?</a></li>
+        <li><a href="#consecuencias">Consecuencias</a></li>
+        <li><a href="#ejemplos">Ejemplos</a></li>
+        <li><a href="#soluciones">Soluciones</a></li>
+        <li><a href="#videoPSA">Verdad</a></li>
+        <li><a href="#actua">Actúa</a></li>
+    </ul>
+</nav>
+
+<header>
+    <h1>El vapeo no es estilo, es adicción.</h1>
+    <p>Datos sin filtros, testimonios reales y herramientas para salir del ciclo.</p>
+    <a href="#quees"><button class="btn">Empieza aquí</button></a>
+</header>
+
+<section id="quees">
+    <h2>¿Qué es el vapeo?</h2>
+    <p>Los cigarrillos electrónicos calientan un líquido compuesto de nicotina, propilenglicol, glicerina y saborizantes para crear un aerosol que se inhala. Muchos creen que es “solo vapor”, pero no hay vapor: hay <strong>químicos que alteran tu cerebro</strong>.</p>
+    <p>Las marcas lanzan sabores a “gominola”, “bubble gum” o “Red Bull” para enganchar a los más jóvenes. A los 15 años tu cerebro aún se está construyendo; la nicotina lo cortocircuita.</p>
+</section>
+
+<section id="consecuencias">
+    <h2>Consecuencias reales</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>🧠 Adicción</h3>
+            <p>Un solo dispositivo puede contener nicotina equivalente a 20 cigarrillos.</p>
+        </div>
+        <div class="card">
+            <h3>🫁 Pulmones</h3>
+            <p>Bronquitis, disminución de la capacidad pulmonar y mayor riesgo de infecciones.</p>
+        </div>
+        <div class="card">
+            <h3>💸 Dinero</h3>
+            <p>150 € al mes = 1.800 € al año. ¿En qué lo estás invirtiendo?</p>
+        </div>
+        <div class="card">
+            <h3>⚖️ Regulación</h3>
+            <p>En España está prohibida la venta a menores, pero online y en tiendas no siempre se cumple.</p>
+        </div>
+    </div>
+</section>
+
+<section id="ejemplos">
+    <h2>Ejemplos cotidianos</h2>
+    <ul>
+        <li>En el baño del instituto huele a “chicle”, pero es nicotina en aerosol.</li>
+        <li>En fiestas se pasa el vapeo como si fuera un chupete colectivo: saliva, bacterias y adicción compartida.</li>
+        <li>En TikTok la industria paga a “influencers” para mostrar trucos de humo sin mencionar que son anuncios.</li>
+    </ul>
+</section>
+
+<section id="soluciones">
+    <h2>Soluciones y propuestas</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>🏫 Educación</h3>
+            <p>Talleres en centros escolares con ex-vapers que cuentan la verdad.</p>
+        </div>
+        <div class="card">
+            <h3>📱 Redes</h3>
+            <p>Campañas #NoEsVapor con reels que destrozan mitos.</p>
+        </div>
+        <div class="card">
+            <h3>🛒 Fiscalidad</h3>
+            <p>Subir impuestos a sabores y limitar publicidad.</p>
+        </div>
+        <div class="card">
+            <h3>📞 Ayuda</h3>
+            <p>Línea gratuita 900 123 123 y app “Dejar de fumar” del Ministerio de Sanidad.</p>
+        </div>
+    </div>
+</section>
+
+<section id="videoPSA">
+    <h2>La verdad en 30 segundos</h2>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/_4WI6Jfjymc?si=RH6qfIUTKBIw6szU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <p><em>Si el enlace no carga, busca en YouTube “Every vape is a hit to your health – Cinema (30 sec)”.</em></p>
+</section>
+
+<section id="actua">
+    <h2>Actúa ahora</h2>
+
+    <!-- Quiz -->
+    <div class="card">
+        <h3>Quiz: ¿Qué sabes?</h3>
+        <p>1. ¿Cuánta nicotina puede tener un solo pod?</p>
+        <label><input type="radio" name="q1" value="a"> a) 1 cigarrillo</label><br>
+        <label><input type="radio" name="q1" value="b"> b) 10 cigarrillos</label><br>
+        <label><input type="radio" name="q1" value="c"> c) 20 cigarrillos</label><br>
+
+        <p>2. ¿A qué edad el cerebro termina de desarrollarse?</p>
+        <label><input type="radio" name="q2" value="a"> a) 18 años</label><br>
+        <label><input type="radio" name="q2" value="b"> b) 21 años</label><br>
+        <label><input type="radio" name="q2" value="c"> c) 25 años</label><br>
+
+        <button class="btn" onclick="checkQuiz()">Ver resultados</button>
+        <p id="quizResult" class="oculto"></p>
+    </div>
+
+    <!-- Dato aleatorio -->
+    <div class="card">
+        <h3>Dato impactante</h3>
+        <button class="btn" onclick="showRandomFact()">Dime un dato</button>
+        <p id="randomFactBox"></p>
+    </div>
+
+    <!-- Compromisos -->
+    <div class="card">
+        <h3>Comprométete</h3>
+        <textarea id="compromisoInput" placeholder="Escribe tu mensaje o compromiso..." rows="3"></textarea><br>
+        <button class="btn" onclick="saveCompromiso()">Enviar</button>
+        <ul id="compromisosList"></ul>
+    </div>
+</section>
+
+<footer>
+    <p>Fuentes oficiales: <a href="https://www.mscbs.gob.es/profesionales/saludPublica/prevPromocion/tabaco/home.htm" target="_blank">Ministerio de Sanidad</a> |
+    <a href="https://www.who.int/es/news-room/fact-sheets/detail/electronic-cigarettes" target="_blank">OMS</a> |
+    Teléfono gratuito: 900 123 123</p>
+</footer>
+
+<script>
+/* Quiz */
+function checkQuiz(){
+    const r1 = document.querySelector('input[name="q1"]:checked');
+    const r2 = document.querySelector('input[name="q2"]:checked');
+    if(!r1 || !r2){
+        alert("Responde todas las preguntas");
+        return;
+    }
+    let score = 0;
+    if(r1.value === "c") score++;
+    if(r2.value === "c") score++;
+    const msg = score === 2
+        ? "¡Bien! Sabes la verdad, ahora actúa."
+        : "Te falta info. Lee más arriba y vuelve.";
+    document.getElementById("quizResult").textContent = msg;
+    document.getElementById("quizResult").classList.remove("oculto");
+}
+
+/* Dato aleatorio */
+const facts = [
+    "Un estudio español encontró que el 60% de los jóvenes que vapea no sabía que contiene nicotina.",
+    "Los líquidos pueden liberar metales pesados como plomo y níquel al calentarse.",
+    "El 70% de quienes intentan dejar el vapeo experimentan síntomas de ansiedad o depresión.",
+    "En EE. UU. se reportaron más de 2.800 hospitalizaciones por lesiones pulmonares relacionadas con el vapeo.",
+    "Los dispositivos pueden explotar: 2.035 casos en EEUU entre 2015-2017."
+];
+function showRandomFact(){
+    const fact = facts[Math.floor(Math.random()*facts.length)];
+    document.getElementById("randomFactBox").textContent = fact;
+}
+
+/* Compromisos */
+function saveCompromiso(){
+    const text = document.getElementById("compromisoInput").value.trim();
+    if(!text){ alert("Escribe algo primero"); return; }
+    let lista = JSON.parse(localStorage.getItem("compromisos") || "[]");
+    lista.unshift(text);
+    localStorage.setItem("compromisos", JSON.stringify(lista));
+    document.getElementById("compromisoInput").value = "";
+    renderCompromisos();
+}
+function renderCompromisos(){
+    const lista = JSON.parse(localStorage.getItem("compromisos") || "[]");
+    const ul = document.getElementById("compromisosList");
+    ul.innerHTML = "";
+    lista.forEach(c=>{
+        const li = document.createElement("li");
+        li.textContent = c;
+        ul.appendChild(li);
+    });
+}
+renderCompromisos();
+</script>
+
+</body>
+</html>
